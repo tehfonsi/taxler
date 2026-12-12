@@ -11,7 +11,7 @@
     /* Language and Environment */
     "target": "es5", /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */
     "lib": [
-      "es6",
+      "es2022",
       "dom"
     ], /* Specify a set of bundled library declaration files that describe the target runtime environment. */
     // "jsx": "preserve",                                /* Specify what JSX code is generated. */
@@ -32,7 +32,7 @@
     // "rootDirs": [],                                   /* Allow multiple folders to be treated as one when resolving modules. */
     // "typeRoots": [],                                  /* Specify multiple folders that act like `./node_modules/@types`. */
     // "types": [],                                      /* Specify type package names to be included without being referenced in a source file. */
-    "types": ["reflect-metadata"],
+    "types": ["node", "reflect-metadata"],
     "moduleResolution": "node",
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,

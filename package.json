@@ -44,29 +44,35 @@
   },
   "homepage": "https://github.com/tehfonsi/taxler#readme",
   "devDependencies": {
-    "@types/node": "^16.7.10",
-    "@types/node-fetch": "^2.5.12",
-    "@types/yargs": "^17.0.2",
-    "dotenv": "^10.0.0",
-    "nodemon": "^2.0.12",
+    "@types/node": "^24.19.5",
+    "@types/yargs": "^17.0.35",
+    "dotenv": "^18.0.10",
+    "nodemon": "^3.1.14",
     "npm-run-all": "^4.1.5",
-    "semantic-release": "^23.1.1",
-    "shx": "^0.3.3",
-    "ts-node": "^10.2.1",
-    "typescript": "^4.4.2"
+    "semantic-release": "^25.0.9",
+    "shx": "^0.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
   },
   "dependencies": {
-    "inversify": "^5.1.1",
-    "moment": "^2.29.1",
-    "node-fetch": "^2.7.0",
-    "reflect-metadata": "^0.1.13",
-    "yargs": "^17.1.1"
+    "inversify": "^7.11.0",
+    "moment": "^2.31.0",
+    "reflect-metadata": "^0.2.2",
+    "yargs": "^17.7.3"
+  },
+  "overrides": {
+    "nodemon": {
+      "minimatch": "^11.0.12"
+    }
+  },
+  "engines": {
+    "node": ">=20"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
     "tag": "latest"
   },
   "volta": {
-    "node": "20.12.2"
+    "node": "24.24.0"
   }
 }

@@ -1,4 +1,3 @@
-import fetch from 'node-fetch';
 import Cache from '../common/cache';
 import { Coin } from '../plugins/common/plugin';
 import { sleep } from '../common/utils';
